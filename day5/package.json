@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  },
+  "name": "day5",
+  "version": "1.0.0",
+  "description": "",
+  "main": "student.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

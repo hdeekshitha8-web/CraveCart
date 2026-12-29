@@ -1,0 +1,31 @@
+
+<html>
+<body>
+
+    <h2>Student Registration</h2>
+
+    <label>Student Name:</label>
+    <input type="text" id="name">
+
+    <br><br>
+
+    <label>Course:</label>
+    <input type="text" id="course">
+
+    <br><br>
+
+    <button onclick="displayStudent()">Register</button>
+
+    <p id="result"></p>
+
+    <script>
+        function displayStudent() {
+            let name = document.getElementById("name").value;
+            let course = document.getElementById("course").value;
+
+            document.getElementById("result").innerHTML = "<h3>Student Registration</h3>" +"Student: " + name +"<br>Course: " + course;
+        }
+    </script>
+
+</body>
+</html>
